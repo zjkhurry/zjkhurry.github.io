@@ -23,7 +23,7 @@ Dr. Jingkun Zhou got the Overseas Excellent Young Scientists Fund. He joined **T
 # 🔥Job Openings
 The lab's research focuses on human-machine integration and smart health, centered on flexible-electronics-driven **intelligent sensing, physiological signal detection, and human-computer interfaces**.
 We are recruiting PhD students, Postdocs, and Research Assistants from a wide range of backgrounds including electronics, computer science, microwave engineering, micro/nano fabrication, materials science, and biomedical engineering. Candidates with research experience in flexible electronics, bioelectronics, or robotics are especially welcome.
-To apply, send the following materials to <a href="mailto:jingkzhou3-c@my.cityu.edu.hk">jingkzhou3-c@my.cityu.edu.hk</a> with the subject line "[Position] + [Semester] + [Your Name]":
+To apply, send the following materials to <a href="mailto:jingkunzhou@sz.tsinghua.edu.cn">jingkunzhou@sz.tsinghua.edu.cn</a> with the subject line "[Position] + [Semester] + [Your Name]":
 <ol>
   <li>CV (including education, working experence, publications, and project involvement);</li>
   <li>1–2 representative publications;</li>
