@@ -23,8 +23,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jingkun Zhou <br> (周靖昆)"
   avatar           : "/images/Jingkun.png"
-  bio              : "City University of Hong Kong"
-  location         : "Sham Shui Po, <br>    Hong Kong"
+  bio              : "Tsinghua Shenzhen International Graduate School"
+  location         : "International Phase A1404, <br>    University Town, Nanshan, <br>  Shenzhen, Guangdong, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=2NT0I8wAAAAJ"
@@ -43,9 +43,9 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : # e.g., "linkedin username"
+  linkedin         : jingkun-zhou-9a3613120 # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
+  orcid            : https://orcid.org/0000-0001-5394-4388 # e.g., "https://orcid.org/xxxx"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
